@@ -32,13 +32,13 @@ function See () {
         for (let index = 0; index <= savedPictures[savedPicturesIndex][0].length - 1; index++) {
             led.plot(savedPictures[savedPicturesIndex][0][index], savedPictures[savedPicturesIndex][1][index])
         }
-        if (autoMode) {
-            basic.pause(1000)
-            if (savedPicturesIndex < savedPictures.length) {
-                savedPicturesIndex += 1
-            } else {
-                savedPicturesIndex = 0
-            }
+    }
+    if (autoMode) {
+        basic.pause(1000)
+        if (savedPicturesIndex < savedPictures.length) {
+            savedPicturesIndex += 1
+        } else {
+            savedPicturesIndex = 0
         }
     }
 }
