@@ -35,7 +35,7 @@ function See () {
     }
     if (autoMode) {
         basic.pause(1000)
-        if (savedPicturesIndex < savedPictures.length) {
+        if (savedPicturesIndex < savedPictures.length - 1) {
             savedPicturesIndex += 1
         } else {
             savedPicturesIndex = 0
@@ -64,7 +64,7 @@ input.onButtonPressed(Button.B, function () {
             cursorY += 1
         }
     } else if (scene == 2) {
-        if (savedPicturesIndex < savedPictures.length && !(autoMode)) {
+        if (savedPicturesIndex < savedPictures.length - 1 && !(autoMode)) {
             savedPicturesIndex += 1
         }
     }
